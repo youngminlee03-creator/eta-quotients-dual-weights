@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+/results/
+/enumerate_3600
+/enumerate_3600.exe
+*.o
+*.obj
